@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 (2026-12-06)
+
+- Dependency updates:
+  - Bump the npm group with 4 updates (#8)
+
 ## 0.2.0 (2026-11-25)
 
 - VGI protocol 3.4: bump @query-farm/vgi to 0.52.3 and @query-farm/vgi-rpc to 0.30.3. **Requires the
